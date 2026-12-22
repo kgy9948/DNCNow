@@ -3,6 +3,8 @@
 **링크로 영상 · 음원을 받고, 가진 파일을 다른 형식으로 바꾸는 Windows 앱 — Download aNd Convert.**
 **Download video and audio from links, and convert your files. For Windows 10 / 11.**
 
+**[🌐 웹사이트 · Website](https://kgy9948.github.io/DNCNow/)** · [다운로드 · Download](../../releases/latest)
+
 > **받아도 되는 것만 받으세요.** 내가 만들었거나, 받아도 된다고 허락받은 콘텐츠만 받으세요. 사이트의 이용 약관과 저작권법을 지키는 것은 쓰는 사람의 책임입니다. DNCNow 는 저작권 보호(DRM)가 걸린 콘텐츠를 받지 않으며, 보호를 푸는 기능도 없습니다.
 >
 > **Only download what you are allowed to.** Use DNCNow for content you made or have permission to download, and follow each site's terms and copyright law. DNCNow does not download DRM-protected content and has no feature to remove protection.

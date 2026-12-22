@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 — 첫 공개 · First release
+## 1.0.0 (2026-12-22) — 첫 공개 · First release
 - **받기**: 유튜브와 yt-dlp 가 지원하는 사이트에서 영상(MP4 · MKV · WebM · 원본)과 음원(MP3 · M4A · OGG · Opus · FLAC · WAV · 원본). 화질 · 음질 고르기, 재생목록에서 골라 받기, 자막 · 표지 · 곡 정보, 형식 직접 고르기
 - **변환**: MP3 · M4A · WAV · OGG · FLAC · Opus · ALAC · AIFF · WMA · AC-3 · MP4 · MKV · WebM · MOV · AVI · WMV · GIF. 여러 파일 한꺼번에, GPU 인코딩(안 되면 CPU), 구간 자르기, 바꿀 필요가 없으면 그대로 옮기기
 - **대기열**: 진행률 · 속도 · 남은 시간, 취소, 다시 시도(이어받기), 저장 위치 바꾸기
