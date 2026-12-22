@@ -1,0 +1,312 @@
+# DNCNow 영어 표 (한국어 원문<TAB>영어). 공용 문자열은 Kit/kit.i18n_en.tsv
+파일을 찾지 못했습니다. 옮겼거나 지웠을 수 있습니다.	File not found. It may have been moved or deleted.
+영상이나 음원 파일이 아니거나 망가진 파일입니다.	This is not a video or audio file, or it is damaged.
+없음	None
+모르는 형식입니다: {0}	Unknown format: {0}
+소리가 없는 파일이라 음원으로 바꿀 수 없습니다.	This file has no sound, so it can't become an audio file.
+영상이 없는 파일이라 GIF 로 바꿀 수 없습니다.	This file has no video, so it can't become a GIF.
+시작 시간이 파일 길이보다 뒤입니다.	The start time is past the end of the file.
+끝 시간은 시작 시간보다 뒤여야 합니다.	The end time must be after the start time.
+(그대로)	(copied)
+파일 길이를 알 수 없어 목표 크기에 맞출 수 없습니다.	The file length is unknown, so it can't be fitted to a target size.
+{0} MB 로는 이 길이를 담을 수 없습니다. 더 크게 정하거나 구간을 줄이세요.	{0} MB is too small for this length. Use a larger size or a shorter section.
+옮겨 담는 중	Copying streams
+변환 중	Converting
+저장할 드라이브에 남은 공간이 없습니다.	The destination drive is full.
+변환하지 못했습니다 (코드 {0}). 줄을 두 번 누르면 자세한 내용이 나옵니다.	Conversion failed (code {0}). Double-click the row for details.
+쿠키 파일을 찾지 못했습니다. 실험실에서 다시 고르거나 끄세요.	Cookie file not found. Choose it again in Labs, or turn the option off.
+올바른 링크가 아닙니다. https:// 로 시작하는 주소를 붙여 넣으세요.	That is not a valid link. Paste an address that starts with https://.
+재생목록에 받을 수 있는 영상이 없습니다.	There is nothing to download in this playlist.
+지금 방송 중인 실시간 영상입니다. 방송이 끝난 뒤에 받을 수 있습니다.	This is a live stream. You can download it after it ends.
+아직 공개되지 않은 예정 영상입니다.	This video has not premiered yet.
+받는 중	Downloading
+영상 · 소리 합치는 중	Merging video and audio
+음원으로 바꾸는 중	Extracting audio
+표지 넣는 중	Adding cover art
+자막 넣는 중	Adding subtitles
+형식 맞추는 중	Changing format
+구간 자르는 중	Cutting sections
+마무리 중	Finishing
+다시 시도하는 중	Trying again
+저작권 보호(DRM)가 걸린 콘텐츠라 받을 수 없습니다. DNCNow 는 보호를 풀지 않습니다.	This content is protected by DRM and can't be downloaded. DNCNow does not remove protection.
+지원하지 않는 사이트이거나, 이 페이지에서 영상을 찾지 못했습니다.	This site is not supported, or there is no video on this page.
+사이트가 지금 이 인터넷 연결을 의심해 로그인을 요구합니다. 잠시 뒤 다시 시도하거나 'yt-dlp' 를 업데이트하세요.	The site suspects this connection and asks for a sign-in. Try again later, or update yt-dlp.
+나이 확인이 필요한 영상이라 로그인 없이는 받을 수 없습니다.	This video is age-restricted and can't be downloaded without signing in.
+비공개 영상입니다.	This video is private.
+채널 회원만 볼 수 있는 영상입니다.	This video is for channel members only.
+지워진 영상입니다.	This video has been removed.
+이 나라에서는 볼 수 없게 막힌 영상입니다.	This video is blocked in your country.
+영상을 찾을 수 없습니다. 지워졌거나 링크가 잘못됐습니다.	Video not found. It was removed, or the link is wrong.
+페이지를 찾을 수 없습니다 (404). 주소를 확인하세요.	Page not found (404). Check the address.
+사이트가 요청이 너무 많다고 막았습니다. 잠시 뒤 다시 시도하세요.	The site is limiting requests. Try again in a while.
+사이트가 다운로드를 거절했습니다 (403). 'yt-dlp' 를 업데이트하고 다시 시도하세요.	The site refused the download (403). Update yt-dlp and try again.
+로그인해야 볼 수 있는 콘텐츠입니다.	You need to sign in to see this content.
+인터넷에 연결하지 못했거나 없는 주소입니다. 연결과 링크를 확인하세요.	No internet connection, or the address does not exist. Check your connection and the link.
+사이트와의 연결이 끊겼습니다. 잠시 뒤 다시 시도하세요.	The connection to the site was lost. Try again in a while.
+저장 위치에 쓸 수 없습니다. 다른 폴더를 고르세요.	Can't write to the save folder. Choose another one.
+고른 형식이 이 영상에 없습니다. 다른 화질이나 형식을 고르세요.	The chosen format is not available for this video. Pick another quality or format.
+받은 뒤 형식을 바꾸다가 실패했습니다. 다른 형식을 골라 다시 시도하세요.	The download finished but changing the format failed. Pick another format and try again.
+사이트가 바뀌어 읽지 못했습니다. '도구' 에서 yt-dlp 를 업데이트하고 다시 시도하세요.	The site has changed and could not be read. Update yt-dlp under Tools and try again.
+받지 못했습니다 (코드 {0}). 줄을 두 번 누르면 자세한 내용이 나옵니다.	Download failed (code {0}). Double-click the row for details.
+취소하는 중	Cancelling
+준비 중	Preparing
+정보 읽는 중	Reading info
+재생목록 {0}개	Playlist, {0} items
+앱이 꺼져 멈췄습니다. '다시 시도' 를 누르면 이어서 받습니다.	Stopped because the app closed. Press Retry to continue.
+앱이 꺼져 멈췄습니다.	Stopped because the app closed.
+변환	Convert
+가진 파일이나 받은 파일을 다른 형식으로 바꿉니다. 원본은 그대로 두고 새 파일을 만듭니다.	Change your files or downloads to another format. The original stays as it is and a new file is made.
+파일 추가…	Add files…
+변환할 파일을 고르세요	Choose files to convert
+영상 · 음원	Video and audio
+모든 파일	All files
+폴더 추가…	Add folder…
+변환 시작	Start converting
+음원으로	To audio
+영상으로	To video
+원본 크기	Original size
+화질 높게	High quality
+화질 보통	Normal quality
+크기 작게	Small file
+원본 파일 옆	Next to the original file
+바꾸기…	Change…
+원본 옆에	Next to original
+저장 위치	Save to
+자세히… (구간 켜짐)	More… (section set)
+자세히…	More…
+폴더를 읽지 못했습니다: {0}	Couldn't read the folder: {0}
+영상이나 음원 파일이 없습니다.	No video or audio files found.
+먼저 변환할 파일을 추가하세요.	Add files to convert first.
+변환 자세히	Conversion options
+바꿀 필요가 없으면 다시 압축하지 않고 그대로 옮기기 (빠르고 화질 그대로)	Copy without re-encoding when possible (fast, no quality loss)
+영상	Video
+영상 코덱	Video codec
+자동 (H.264)	Auto (H.264)
+인코딩	Encoding
+GPU 를 쓰고, 안 되면 CPU	GPU, or CPU if that fails
+CPU 만 (느리지만 크기가 작음)	CPU only (slower, smaller files)
+초당 장면 수	Frames per second
+원본대로	Same as original
+소리	Audio
+음질	Audio quality
+자동	Auto
+샘플 레이트	Sample rate
+채널	Channels
+스테레오	Stereo
+모노	Mono
+일부만 변환	Convert only a section
+시작	Start
+끝	End
+예: 1:30 (비우면 처음 · 끝까지)	e.g. 1:30 (blank = whole file)
+목표 크기	Target size
+MB (0 = 쓰지 않음)	MB (0 = off)
+실험실의 '소리 크기 고르게 맞추기' 가 켜져 있습니다.	'Even out loudness' is on in Labs.
+받기	Download
+도구	Tools
+실험실	Labs
+작업 {0}개가 아직 끝나지 않았습니다. 멈추고 끝낼까요?	{0} tasks are not finished. Stop them and quit?
+받던 것은 다음에 '다시 시도' 로 이어받을 수 있습니다.	You can continue downloads next time with Retry.
+작업 {0}개가 아직 끝나지 않았습니다. 멈추고 끝낼까요?\n\n받던 것은 다음에 '다시 시도' 로 이어받을 수 있습니다.	{0} tasks are not finished. Stop them and quit?\n\nYou can continue downloads next time with Retry.
+끝내기	Quit
+계속하기	Keep going
+작업 {0}개가 끝나지 않았습니다	{0} tasks are not finished
+복사한 링크: {0}	Copied link: {0}
+{0}개	{0}
+처음 한 번 필요한 도구를 받아야 합니다: {0}	Some tools are needed first: {0}
+도구 받기	Get tools
+도구 새 버전이 있습니다: {0}	New tool versions: {0}
+받기나 변환이 끝난 뒤에 도구를 바꿀 수 있습니다.	You can change tools after downloads and conversions finish.
+이 일을 하려면 도구를 받아야 합니다: {0} (약 {1} MB)\n\n공식 GitHub 배포처에서 받아 SHA-256 값을 확인한 뒤 설치합니다.	This needs the following tools: {0} (about {1} MB)\n\nThey come from the official GitHub releases and are installed after a SHA-256 check.
+DNCNow 시작하기	Welcome to DNCNow
+링크를 붙여 넣으면 영상 · 음원을 받고, 가진 파일은 다른 형식으로 바꿔 줍니다.	Paste a link to download video or audio, and convert the files you have to other formats.
+도구 받고 시작	Get tools and start
+필요한 도구	Tools needed
+각각 공식 GitHub 배포처에서 받고, SHA-256 값이 맞을 때만 설치합니다.	Each one comes from its official GitHub releases and is installed only if its SHA-256 matches.
+내가 만들었거나, 받아도 된다고 허락받은 콘텐츠만 받으세요. 저작권 보호(DRM)가 걸린 것은 받지 않습니다.	Only download content you made or have permission to download. DRM-protected content is not downloaded.
+저장할 폴더를 고르세요	Choose a folder to save to
+파일	File
+제목	Title
+상태	Status
+속도	Speed
+남은 시간	Time left
+형식	Format
+형식 · 화질	Format · quality
+결과	Result
+끝난 것 지우기	Clear finished
+파일을 추가하거나 이 창에 끌어다 놓으세요.	Add files, or drop them on this window.
+링크를 붙여 넣고 '받기' 를 누르세요. 여러 개도 한 번에 넣을 수 있습니다.	Paste a link and press Download. You can paste several at once.
+진행 {0} · 대기 {1} · 끝남 {2} · 실패 {3}	Running {0} · Waiting {1} · Done {2} · Failed {3}
+고르기를 기다림	Waiting for your choice
+준비됨	Ready
+기다리는 중	Waiting
+끝남	Done
+실패	Failed
+취소함	Cancelled
+오류 자세히	Error details
+오류 자세히…	Error details…
+열기	Open
+폴더에서 보기	Show in folder
+재생목록에서 고르기…	Choose from playlist…
+변환하기…	Convert…
+다시 시도	Retry
+취소	Cancel
+링크 복사	Copy link
+목록에서 지우기	Remove from list
+폴더를 열지 못했습니다: {0}	Couldn't open the folder: {0}
+유튜브를 비롯해 yt-dlp 가 지원하는 1,000곳이 넘는 사이트의 링크를 받습니다. 받아도 되는 콘텐츠만 받으세요.	Works with YouTube and over 1,000 other sites supported by yt-dlp. Only download what you are allowed to.
+붙여넣기	Paste
+먼저 링크를 붙여 넣으세요.	Paste a link first.
+음원	Audio
+정보 · 형식 고르기	Info · pick format
+링크 하나를 넣고 누르세요.	Enter one link first.
+재생목록 전체	Whole playlist
+폴더 열기	Open folder
+받기 자세히	Download options
+파일 이름	File name
+여기서 바꾼 것은 다음에 넣는 링크부터 적용됩니다.	Changes apply to links you add from now on.
+여기서 바꾼 것은 다음에 시작하는 변환부터 적용됩니다.	Changes apply to conversions you start from now on.
+받지 않을 것은 체크를 끄세요.	Uncheck anything you don't want.
+DNCNow 가 함께 쓰는 도구와 라이선스입니다.	Tools DNCNow works with, and their licenses.
+제목 · 올린 사람 · 챕터 정보를 파일에 넣기	Add title, uploader and chapters to the file
+표지 그림을 파일에 넣기 (MP4 · MKV · MP3 · M4A · OGG · Opus · FLAC)	Add cover art to the file (MP4 · MKV · MP3 · M4A · OGG · Opus · FLAC)
+표지 그림을 따로 저장 (JPG)	Save cover art as a separate JPG
+재생목록은 제목으로 폴더를 만들어 담기	Put playlists in a folder named after them
+H.264 를 먼저 고르기 (오래된 기기용, 유튜브는 1080p 까지)	Prefer H.264 (for older devices, up to 1080p on YouTube)
+자막 받기	Get subtitles
+자막 언어 (쉼표로 나눔)	Subtitle languages (comma-separated)
+자동으로 만든 자막도	Include auto-generated subtitles
+자막을 영상 안에 넣기 (끄면 SRT 파일로)	Put subtitles inside the video (off = SRT files)
+일부 구간만 받기	Download only a section
+재생목록에서 고르기	Choose from playlist
+고른 것 받기	Download selected
+번호	No.
+길이	Length
+모두 고르기	Select all
+모두 빼기	Select none
+정보 읽기	Reading info
+정보 읽는 중…	Reading info…
+재생목록입니다 ({0}개). 고르러 갈까요?	This is a playlist ({0} items). Choose from it?
+고르기	Choose
+아무것도 고르지 않으면 지금 설정대로 받습니다. 영상 하나와 소리 하나까지 고를 수 있습니다.	Select nothing to use your current settings. You can pick up to one video and one audio format.
+종류	Type
+화질	Quality
+코덱	Codec
+비트레이트	Bitrate
+크기	Size
+비고	Notes
+영상+소리	Video + audio
+영상만	Video only
+소리만	Audio only
+영상 하나와 소리 하나까지만 고를 수 있습니다.	You can pick at most one video and one audio format.
+DNCNow 는 이름난 오픈소스 도구로 받고 바꿉니다. 공식 GitHub 배포처에서만 받고, SHA-256 값이 맞을 때만 설치합니다.	DNCNow downloads and converts with well-known open-source tools. They come only from the official GitHub releases and are installed only if the SHA-256 matches.
+설치됨: {0}	Installed: {0}
+새 버전 {0}	new version {0}
+새 버전	New versions
+PC 에 있는 것을 쓰는 중 ({0})	Using the one already on this PC ({0})
+아직 없음	Not installed
+다시 받기	Download again
+받기 ({0} MB)	Get ({0} MB)
+업데이트	Update
+배포처	Source
+지우기	Remove
+{0} 을(를) 지울까요? 필요하면 다시 받을 수 있습니다.	Remove {0}? You can get it again when needed.
+라이선스	License
+사이트는 자주 바뀝니다. 갑자기 받아지지 않으면 yt-dlp 부터 업데이트하세요.	Sites change often. If downloads suddenly stop working, update yt-dlp first.
+하루에 한 번 새 버전 확인 (받기 전에 물어봄)	Check for new versions once a day (asks before downloading)
+DNCNow 가 받은 도구가 아직 없습니다.	DNCNow has not downloaded any tools yet.
+새 버전 확인	Check for new versions
+모두 최신 버전입니다.	Everything is up to date.
+오픈소스 고지	Open-source notices
+도구마다 자기 라이선스가 있습니다. DNCNow 는 도구를 고치지 않고 따로 실행만 합니다.	Each tool has its own license. DNCNow does not modify them and only runs them as separate programs.
+고지 보기	Show notices
+아직 다듬는 중인 기능입니다. 모두 기본으로 꺼져 있고, 꺼 두면 DNCNow 동작에 아무 영향이 없습니다.	These features are still being worked on. They are all off by default and change nothing while off.
+파일 고르기…	Choose file…
+쿠키 파일을 고르세요	Choose a cookie file
+비우기	Clear
+기억 지우기	Forget all
+{0}개 기억함	{0} remembered
+동시에 받기	Downloads at once
+한 파일을 나눠 받기	Split each file
+나누지 않음	Don't split
+{0}조각	{0} pieces
+속도 제한	Speed limit
+동시에 변환	Conversions at once
+CPU 로 영상을 인코딩할 때 다른 프로그램에 양보하기 (낮은 우선순위)	Give way to other programs when encoding video on the CPU (low priority)
+알림 · 기록	Alerts · history
+다 끝나면 작업 표시줄에서 깜빡이기	Flash the taskbar button when everything is done
+받기 · 변환 기록 모두 지우기	Clear all history
+기록을 지웠습니다. 받은 파일은 그대로 있습니다.	History cleared. Your files are untouched.
+예시 영상 · Sample clip 1	Sample clip 1
+예시 영상 · Sample clip 2	Sample clip 2
+예시 음원 · Sample song	Sample song
+예시 영상 · Sample clip 3	Sample clip 3
+최고 화질	Best quality
+원본 형식 그대로	Keep original format
+최고 음질	Best quality
+GIF (움직이는 그림)	GIF (animated)
+제목 [영상 ID]	Title [video ID]
+올린 사람 - 제목	Uploader - title
+날짜 제목	Date and title
+시간은 90, 1:30, 1:02:03 처럼 적어 주세요.	Write times like 90, 1:30 or 1:02:03.
+복사한 링크 알아채기	Notice copied links
+DNCNow 가 켜져 있을 때 링크를 복사하면 받기 화면에 띄워 줍니다. 저절로 받지는 않습니다.	While DNCNow is open, copying a link offers it for download. Nothing downloads by itself.
+켜 둔 동안 클립보드의 글자에서 링크만 확인합니다. 저장하거나 보내지 않습니다.	While on, clipboard text is checked for links only. It is not stored or sent.
+받기 › 자세히 에서 시작 · 끝 시간을 정해 그 부분만 받습니다.	Set start and end times under Download › More to get only that part.
+자르는 곳을 다시 인코딩해서 느릴 수 있고, 사이트에 따라 안 될 수 있습니다. 자막은 시간이 맞지 않을 수 있습니다.	The cut points are re-encoded, so it can be slow, and some sites don't support it. Subtitles may be out of sync.
+두 번 눌러서 고르세요	Double-click to choose
+광고 구간 빼고 받기 (SponsorBlock)	Leave out sponsored parts (SponsorBlock)
+유튜브 영상 속 협찬 · 자기 홍보 · 구독 부탁 구간을 이용자들이 모은 목록을 보고 잘라 냅니다.	Cuts sponsored parts, self-promotion and subscribe reminders from YouTube videos using a list made by users.
+영상 ID 의 해시 일부를 외부 서비스(sponsor.ajay.app)에 보냅니다. 목록이 틀리면 필요한 부분이 잘릴 수 있습니다.	Sends part of a hash of the video ID to an outside service (sponsor.ajay.app). If the list is wrong, parts you want may be cut.
+로그인 쿠키 파일 쓰기	Use a sign-in cookie file
+내 계정으로만 볼 수 있는 영상을 받을 때, 브라우저에서 내보낸 cookies.txt 를 씁니다.	Uses a cookies.txt exported from your browser for videos only your account can see.
+쿠키 파일은 로그인과 같은 힘이 있습니다. 남에게 주지 마세요. 사이트가 계정을 제한할 수 있습니다.	A cookie file works like your sign-in. Never share it. Sites may restrict your account.
+재생목록에서 이미 받은 것 건너뛰기	Skip playlist items you already have
+전에 받은 영상을 기억해 두고, 같은 재생목록을 다시 넣으면 새 영상만 받습니다.	Remembers what you downloaded, so adding the same playlist again gets only new videos.
+파일을 지웠어도 받은 것으로 기억합니다. 기억은 아래에서 지울 수 있습니다.	Items count as downloaded even if you deleted the file. You can clear the memory below.
+목표 크기에 맞춰 변환	Convert to a target size
+변환 › 자세히 에서 정한 크기(MB)를 넘지 않게 화질을 자동으로 맞춥니다. MP4 · MKV · MOV 만.	Adjusts quality to stay under the size (MB) set in Convert › More. MP4, MKV and MOV only.
+두 번 인코딩해서 오래 걸리고, 목표가 너무 작으면 화질이 크게 떨어집니다.	Encodes twice, so it takes longer. Very small targets look bad.
+소리 크기 고르게 맞추기	Even out loudness
+변환할 때 소리 크기를 -14 LUFS (유튜브 · 음악 앱과 비슷한 크기)로 맞춥니다.	Sets loudness to -14 LUFS when converting (about the same as YouTube and music apps).
+소리를 항상 다시 인코딩합니다. 음악의 셈여림이 조금 달라질 수 있습니다.	Audio is always re-encoded. Quiet and loud parts of music may change a little.
+yt-dlp 미리보기 판 쓰기	Use yt-dlp preview builds
+정식 판이 아직 고치지 못한 사이트를 먼저 고친 판(nightly)을 씁니다. 켜거나 끈 뒤 '도구' 에서 업데이트하세요.	Uses nightly builds, which fix broken sites sooner. After changing this, update under Tools.
+덜 시험된 판이라 다른 사이트가 안 될 수 있습니다.	These builds are less tested, so other sites may break.
+이름에 쓸 수 없는 글자가 있습니다.	The name contains characters that can't be used.
+받기 · 영상	Download · video
+받기 · 음원	Download · audio
+변환 · 영상	Convert · video
+변환 · 음원	Convert · audio
+알 수 없는 명령: {0}	Unknown command: {0}
+취소했습니다	Cancelled
+dncnow get <링크>... [-f mp4|mkv|webm|orig] [--res 1080] [-o 폴더] [--playlist]	dncnow get <link>... [-f mp4|mkv|webm|orig] [--res 1080] [-o folder] [--playlist]
+영상 받기	Download video
+dncnow get <링크>... -a mp3|m4a|ogg|opus|flac|wav [-b 320] [-o 폴더]	dncnow get <link>... -a mp3|m4a|ogg|opus|flac|wav [-b 320] [-o folder]
+음원 받기	Download audio
+dncnow convert <파일>... -f mp3|mp4|wav|ogg|… [-b 192] [--res 720] [--from 0:10] [--to 1:20] [-o 폴더]	dncnow convert <file>... -f mp3|mp4|wav|ogg|… [-b 192] [--res 720] [--from 0:10] [--to 1:20] [-o folder]
+변환 (원본은 그대로)	Convert (the original stays)
+dncnow info <링크> [--json]	dncnow info <link> [--json]
+제목 · 길이 · 받을 수 있는 형식	Title, length and available formats
+도구 상태 · 받기 · 업데이트	Tool status, install, update
+쓸 수 있는 형식	Available formats
+재생목록입니다 ({0}개). 모두 받으려면 --playlist 를 붙이세요.	This is a playlist ({0} items). Add --playlist to download all of it.
+변환할 파일과 형식을 주세요. 예: dncnow convert 노래.flac -f mp3	Give a file and a format, e.g. dncnow convert song.flac -f mp3
+찾을 수 없음: {0}	Not found: {0}
+링크 하나를 주세요.	Give one link.
+PC 에 있는 것	already on this PC
+링크에서 영상 · 음원을 받습니다 (유튜브 등 1,000곳이 넘는 사이트)	Downloads video and audio from links (YouTube and over 1,000 other sites)
+형식을 바꾸고, 영상과 소리를 하나로 합칩니다	Converts formats and joins video with audio
+유튜브의 화질 목록을 빠짐없이 읽는 데 필요합니다	Needed to read the full list of YouTube qualities
+{0} 이(가) 필요합니다. '도구' 에서 받아 주세요.	{0} is needed. Get it under Tools.
+도구 배포처에 연결하지 못했습니다. 인터넷 연결을 확인하세요.	Couldn't reach the download source. Check your internet connection.
+도구의 최신 버전을 찾지 못했습니다.	Couldn't find the latest version of the tool.
+도구의 확인 값(SHA-256)을 찾지 못했습니다.	Couldn't find the tool's SHA-256 checksum.
+{0} 받는 중… {1} / {2}	Downloading {0}… {1} / {2}
+{0} 을(를) 받지 못했습니다. 인터넷 연결을 확인하고 다시 시도하세요.	Couldn't download {0}. Check your internet connection and try again.
+{0} 최신 버전 확인 중…	Looking up the latest {0}…
+{0} 확인 중… (SHA-256)	Checking {0}… (SHA-256)
+{0} 파일이 배포처의 확인 값(SHA-256)과 달라 설치하지 않았습니다. 잠시 뒤 다시 시도하세요.	{0} was not installed because its SHA-256 did not match the published one. Try again in a while.
+{0} 푸는 중…	Unpacking {0}…
+압축 파일의 경로가 올바르지 않습니다.	The archive contains an invalid path.
+{0} 압축 파일에 실행 파일이 없습니다.	The {0} archive has no program in it.
+{0} 을(를) 쓰는 중이라 바꾸지 못했습니다. 작업이 끝난 뒤 다시 시도하세요.	{0} is in use and could not be replaced. Try again when the current work is done.

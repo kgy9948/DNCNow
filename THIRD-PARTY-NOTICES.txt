@@ -1,0 +1,49 @@
+DNCNow - third-party notices · 오픈소스 고지
+============================================================
+
+DNCNow 는 아래 도구를 설치 파일에 넣어 배포하지 않습니다. 사용자가 앱에서 받기를 누르면
+각 도구의 공식 GitHub 릴리스에서 이 PC 로 바로 내려받고, 같은 릴리스가 알려 주는
+SHA-256 값과 맞을 때만 설치합니다. 도구는 고치지 않고 별도 프로그램으로 실행합니다.
+
+DNCNow does not bundle the tools below. When you choose to get them, they are downloaded
+to this PC directly from each project's official GitHub releases and installed only if the
+SHA-256 published with that release matches. They are unmodified and run as separate programs.
+
+------------------------------------------------------------
+yt-dlp                                  The Unlicense (public domain)
+https://github.com/yt-dlp/yt-dlp
+The Windows build also contains third-party components under their own licences
+(Python, mutagen GPL-2.0-or-later, pycryptodome, certifi, requests, websockets, curl_cffi
+and others). See THIRD_PARTY_LICENSES.txt in the yt-dlp repository:
+https://github.com/yt-dlp/yt-dlp/blob/master/THIRD_PARTY_LICENSES.txt
+
+------------------------------------------------------------
+FFmpeg                                  GNU General Public License, version 3
+https://ffmpeg.org  -  build: https://github.com/BtbN/FFmpeg-Builds
+The GPL build is used because it includes x264 and x265. The licence text is installed next
+to the program (tools\ffmpeg\LICENSE.txt). Source code: https://git.ffmpeg.org/ffmpeg.git
+and the build scripts in the BtbN/FFmpeg-Builds repository.
+FFmpeg is a trademark of Fabrice Bellard, originator of the FFmpeg project.
+
+------------------------------------------------------------
+Deno                                    MIT License
+https://github.com/denoland/deno
+Copyright 2018-2026 the Deno authors.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this
+software and associated documentation files (the "Software"), to deal in the Software
+without restriction, including without limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons
+to whom the Software is furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all copies or
+substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE
+FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+------------------------------------------------------------
+SponsorBlock (실험실에서 켰을 때만 · only if turned on in Labs)
+Uses SponsorBlock data from https://sponsor.ajay.app/ licensed under CC BY-NC-SA 4.0.
