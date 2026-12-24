@@ -1,4 +1,4 @@
-# DNCNow 영어 표 (한국어 원문<TAB>영어). 공용 문자열은 Kit/kit.i18n_en.tsv
+# DropIn 영어 표 (한국어 원문<TAB>영어). 공용 문자열은 Kit/kit.i18n_en.tsv
 파일을 찾지 못했습니다. 옮겼거나 지웠을 수 있습니다.	File not found. It may have been moved or deleted.
 영상이나 음원 파일이 아니거나 망가진 파일입니다.	This is not a video or audio file, or it is damaged.
 없음	None
@@ -28,7 +28,7 @@
 구간 자르는 중	Cutting sections
 마무리 중	Finishing
 다시 시도하는 중	Trying again
-저작권 보호(DRM)가 걸린 콘텐츠라 받을 수 없습니다. DNCNow 는 보호를 풀지 않습니다.	This content is protected by DRM and can't be downloaded. DNCNow does not remove protection.
+저작권 보호(DRM)가 걸린 콘텐츠라 받을 수 없습니다. DropIn 은 보호를 풀지 않습니다.	This content is protected by DRM and can't be downloaded. DropIn does not remove protection.
 지원하지 않는 사이트이거나, 이 페이지에서 영상을 찾지 못했습니다.	This site is not supported, or there is no video on this page.
 사이트가 지금 이 인터넷 연결을 의심해 로그인을 요구합니다. 잠시 뒤 다시 시도하거나 'yt-dlp' 를 업데이트하세요.	The site suspects this connection and asks for a sign-in. Try again later, or update yt-dlp.
 나이 확인이 필요한 영상이라 로그인 없이는 받을 수 없습니다.	This video is age-restricted and can't be downloaded without signing in.
@@ -117,7 +117,7 @@ MB (0 = 쓰지 않음)	MB (0 = off)
 도구 새 버전이 있습니다: {0}	New tool versions: {0}
 받기나 변환이 끝난 뒤에 도구를 바꿀 수 있습니다.	You can change tools after downloads and conversions finish.
 이 일을 하려면 도구를 받아야 합니다: {0} (약 {1} MB)\n\n공식 GitHub 배포처에서 받아 SHA-256 값을 확인한 뒤 설치합니다.	This needs the following tools: {0} (about {1} MB)\n\nThey come from the official GitHub releases and are installed after a SHA-256 check.
-DNCNow 시작하기	Welcome to DNCNow
+DropIn 시작하기	Welcome to DropIn
 링크를 붙여 넣으면 영상 · 음원을 받고, 가진 파일은 다른 형식으로 바꿔 줍니다.	Paste a link to download video or audio, and convert the files you have to other formats.
 도구 받고 시작	Get tools and start
 필요한 도구	Tools needed
@@ -166,7 +166,7 @@ DNCNow 시작하기	Welcome to DNCNow
 여기서 바꾼 것은 다음에 넣는 링크부터 적용됩니다.	Changes apply to links you add from now on.
 여기서 바꾼 것은 다음에 시작하는 변환부터 적용됩니다.	Changes apply to conversions you start from now on.
 받지 않을 것은 체크를 끄세요.	Uncheck anything you don't want.
-DNCNow 가 함께 쓰는 도구와 라이선스입니다.	Tools DNCNow works with, and their licenses.
+DropIn 이 함께 쓰는 도구와 라이선스입니다.	Tools DropIn works with, and their licenses.
 제목 · 올린 사람 · 챕터 정보를 파일에 넣기	Add title, uploader and chapters to the file
 표지 그림을 파일에 넣기 (MP4 · MKV · MP3 · M4A · OGG · Opus · FLAC)	Add cover art to the file (MP4 · MKV · MP3 · M4A · OGG · Opus · FLAC)
 표지 그림을 따로 저장 (JPG)	Save cover art as a separate JPG
@@ -198,7 +198,7 @@ H.264 를 먼저 고르기 (오래된 기기용, 유튜브는 1080p 까지)	Pref
 영상만	Video only
 소리만	Audio only
 영상 하나와 소리 하나까지만 고를 수 있습니다.	You can pick at most one video and one audio format.
-DNCNow 는 이름난 오픈소스 도구로 받고 바꿉니다. 공식 GitHub 배포처에서만 받고, SHA-256 값이 맞을 때만 설치합니다.	DNCNow downloads and converts with well-known open-source tools. They come only from the official GitHub releases and are installed only if the SHA-256 matches.
+DropIn 은 이름난 오픈소스 도구로 받고 바꿉니다. 공식 GitHub 배포처에서만 받고, SHA-256 값이 맞을 때만 설치합니다.	DropIn downloads and converts with well-known open-source tools. They come only from the official GitHub releases and are installed only if the SHA-256 matches.
 설치됨: {0}	Installed: {0}
 새 버전 {0}	new version {0}
 새 버전	New versions
@@ -213,13 +213,13 @@ PC 에 있는 것을 쓰는 중 ({0})	Using the one already on this PC ({0})
 라이선스	License
 사이트는 자주 바뀝니다. 갑자기 받아지지 않으면 yt-dlp 부터 업데이트하세요.	Sites change often. If downloads suddenly stop working, update yt-dlp first.
 하루에 한 번 새 버전 확인 (받기 전에 물어봄)	Check for new versions once a day (asks before downloading)
-DNCNow 가 받은 도구가 아직 없습니다.	DNCNow has not downloaded any tools yet.
+DropIn 이 받은 도구가 아직 없습니다.	DropIn has not downloaded any tools yet.
 새 버전 확인	Check for new versions
 모두 최신 버전입니다.	Everything is up to date.
 오픈소스 고지	Open-source notices
-도구마다 자기 라이선스가 있습니다. DNCNow 는 도구를 고치지 않고 따로 실행만 합니다.	Each tool has its own license. DNCNow does not modify them and only runs them as separate programs.
+도구마다 자기 라이선스가 있습니다. DropIn 은 도구를 고치지 않고 따로 실행만 합니다.	Each tool has its own license. DropIn does not modify them and only runs them as separate programs.
 고지 보기	Show notices
-아직 다듬는 중인 기능입니다. 모두 기본으로 꺼져 있고, 꺼 두면 DNCNow 동작에 아무 영향이 없습니다.	These features are still being worked on. They are all off by default and change nothing while off.
+아직 다듬는 중인 기능입니다. 모두 기본으로 꺼져 있고, 꺼 두면 DropIn 동작에 아무 영향이 없습니다.	These features are still being worked on. They are all off by default and change nothing while off.
 파일 고르기…	Choose file…
 쿠키 파일을 고르세요	Choose a cookie file
 비우기	Clear
@@ -249,7 +249,7 @@ GIF (움직이는 그림)	GIF (animated)
 날짜 제목	Date and title
 시간은 90, 1:30, 1:02:03 처럼 적어 주세요.	Write times like 90, 1:30 or 1:02:03.
 복사한 링크 알아채기	Notice copied links
-DNCNow 가 켜져 있을 때 링크를 복사하면 받기 화면에 띄워 줍니다. 저절로 받지는 않습니다.	While DNCNow is open, copying a link offers it for download. Nothing downloads by itself.
+DropIn 이 켜져 있을 때 링크를 복사하면 받기 화면에 띄워 줍니다. 저절로 받지는 않습니다.	While DropIn is open, copying a link offers it for download. Nothing downloads by itself.
 켜 둔 동안 클립보드의 글자에서 링크만 확인합니다. 저장하거나 보내지 않습니다.	While on, clipboard text is checked for links only. It is not stored or sent.
 받기 › 자세히 에서 시작 · 끝 시간을 정해 그 부분만 받습니다.	Set start and end times under Download › More to get only that part.
 자르는 곳을 다시 인코딩해서 느릴 수 있고, 사이트에 따라 안 될 수 있습니다. 자막은 시간이 맞지 않을 수 있습니다.	The cut points are re-encoded, so it can be slow, and some sites don't support it. Subtitles may be out of sync.
@@ -279,18 +279,18 @@ yt-dlp 미리보기 판 쓰기	Use yt-dlp preview builds
 변환 · 음원	Convert · audio
 알 수 없는 명령: {0}	Unknown command: {0}
 취소했습니다	Cancelled
-dncnow get <링크>... [-f mp4|mkv|webm|orig] [--res 1080] [-o 폴더] [--playlist]	dncnow get <link>... [-f mp4|mkv|webm|orig] [--res 1080] [-o folder] [--playlist]
+dropin get <링크>... [-f mp4|mkv|webm|orig] [--res 1080] [-o 폴더] [--playlist]	dropin get <link>... [-f mp4|mkv|webm|orig] [--res 1080] [-o folder] [--playlist]
 영상 받기	Download video
-dncnow get <링크>... -a mp3|m4a|ogg|opus|flac|wav [-b 320] [-o 폴더]	dncnow get <link>... -a mp3|m4a|ogg|opus|flac|wav [-b 320] [-o folder]
+dropin get <링크>... -a mp3|m4a|ogg|opus|flac|wav [-b 320] [-o 폴더]	dropin get <link>... -a mp3|m4a|ogg|opus|flac|wav [-b 320] [-o folder]
 음원 받기	Download audio
-dncnow convert <파일>... -f mp3|mp4|wav|ogg|… [-b 192] [--res 720] [--from 0:10] [--to 1:20] [-o 폴더]	dncnow convert <file>... -f mp3|mp4|wav|ogg|… [-b 192] [--res 720] [--from 0:10] [--to 1:20] [-o folder]
+dropin convert <파일>... -f mp3|mp4|wav|ogg|… [-b 192] [--res 720] [--from 0:10] [--to 1:20] [-o 폴더]	dropin convert <file>... -f mp3|mp4|wav|ogg|… [-b 192] [--res 720] [--from 0:10] [--to 1:20] [-o folder]
 변환 (원본은 그대로)	Convert (the original stays)
-dncnow info <링크> [--json]	dncnow info <link> [--json]
+dropin info <링크> [--json]	dropin info <link> [--json]
 제목 · 길이 · 받을 수 있는 형식	Title, length and available formats
 도구 상태 · 받기 · 업데이트	Tool status, install, update
 쓸 수 있는 형식	Available formats
 재생목록입니다 ({0}개). 모두 받으려면 --playlist 를 붙이세요.	This is a playlist ({0} items). Add --playlist to download all of it.
-변환할 파일과 형식을 주세요. 예: dncnow convert 노래.flac -f mp3	Give a file and a format, e.g. dncnow convert song.flac -f mp3
+변환할 파일과 형식을 주세요. 예: dropin convert 노래.flac -f mp3	Give a file and a format, e.g. dropin convert song.flac -f mp3
 찾을 수 없음: {0}	Not found: {0}
 링크 하나를 주세요.	Give one link.
 PC 에 있는 것	already on this PC

@@ -1,13 +1,15 @@
-# DNCNow
+# DropIn
+
+(옛 이름: DNCNow · formerly DNCNow)
 
 **링크로 영상 · 음원을 받고, 가진 파일을 다른 형식으로 바꾸는 Windows 앱 — Download aNd Convert.**
 **Download video and audio from links, and convert your files. For Windows 10 / 11.**
 
-**[🌐 웹사이트 · Website](https://kgy9948.github.io/DNCNow/)** · [다운로드 · Download](../../releases/latest)
+**[🌐 웹사이트 · Website](https://kgy9948.github.io/DropIn/)** · [다운로드 · Download](../../releases/latest)
 
-> **받아도 되는 것만 받으세요.** 내가 만들었거나, 받아도 된다고 허락받은 콘텐츠만 받으세요. 사이트의 이용 약관과 저작권법을 지키는 것은 쓰는 사람의 책임입니다. DNCNow 는 저작권 보호(DRM)가 걸린 콘텐츠를 받지 않으며, 보호를 푸는 기능도 없습니다.
+> **받아도 되는 것만 받으세요.** 내가 만들었거나, 받아도 된다고 허락받은 콘텐츠만 받으세요. 사이트의 이용 약관과 저작권법을 지키는 것은 쓰는 사람의 책임입니다. DropIn 은 저작권 보호(DRM)가 걸린 콘텐츠를 받지 않으며, 보호를 푸는 기능도 없습니다.
 >
-> **Only download what you are allowed to.** Use DNCNow for content you made or have permission to download, and follow each site's terms and copyright law. DNCNow does not download DRM-protected content and has no feature to remove protection.
+> **Only download what you are allowed to.** Use DropIn for content you made or have permission to download, and follow each site's terms and copyright law. DropIn does not download DRM-protected content and has no feature to remove protection.
 
 <p><img src="docs/img/download-dark.png" width="49%" alt="받기 화면"> <img src="docs/img/convert-light.png" width="49%" alt="변환 화면"></p>
 
@@ -32,7 +34,7 @@
 그 밖에: 심플 다크 / 심플 라이트 / 자동, 한국어 · English, 포터블, CLI, 앱 자체 업데이트
 
 ## 도구
-DNCNow 는 아래 오픈소스 도구를 **처음 한 번** 공식 GitHub 릴리스에서 받아 씁니다 (약 160 MB). SHA-256 값이 맞을 때만 설치하고, '도구' 화면에서 업데이트합니다. FFmpeg 와 JavaScript 실행기(Deno · Node.js)는 PC 에 있으면 그것을 씁니다.
+DropIn 은 아래 오픈소스 도구를 **처음 한 번** 공식 GitHub 릴리스에서 받아 씁니다 (약 160 MB). SHA-256 값이 맞을 때만 설치하고, '도구' 화면에서 업데이트합니다. FFmpeg 와 JavaScript 실행기(Deno · Node.js)는 PC 에 있으면 그것을 씁니다.
 
 | 도구 | 하는 일 | 라이선스 |
 |---|---|---|
@@ -44,15 +46,15 @@ DNCNow 는 아래 오픈소스 도구를 **처음 한 번** 공식 GitHub 릴리
 
 ## CLI
 ```
-dncnow get <링크>... [-f mp4|mkv|webm|orig] [--res 1080] [-o 폴더] [--playlist]
-dncnow get <링크>... -a mp3|m4a|ogg|opus|flac|wav [-b 320] [-o 폴더]
-dncnow convert <파일>... -f mp3|mp4|wav|ogg|… [-b 192] [--res 720] [--from 0:10] [--to 1:20] [-o 폴더]
-dncnow info <링크> [--json]
-dncnow tools [install|update]
+dropin get <링크>... [-f mp4|mkv|webm|orig] [--res 1080] [-o 폴더] [--playlist]
+dropin get <링크>... -a mp3|m4a|ogg|opus|flac|wav [-b 320] [-o 폴더]
+dropin convert <파일>... -f mp3|mp4|wav|ogg|… [-b 192] [--res 720] [--from 0:10] [--to 1:20] [-o 폴더]
+dropin info <링크> [--json]
+dropin tools [install|update]
 ```
 
 ## 저장하는 것
-- 설정 · 대기열 기록: `%APPDATA%\NAMU.LABS\DNCNow`, 도구: `%LOCALAPPDATA%\NAMU.LABS\DNCNow`
+- 설정 · 대기열 기록: `%APPDATA%\NAMU.LABS\DropIn`, 도구: `%LOCALAPPDATA%\NAMU.LABS\DropIn`
 - exe 옆에 `portable.txt` 가 있으면 모두 exe 옆 `data` 폴더에
 - 링크와 기록은 이 PC 에만 남습니다. 설정에서 한 번에 지울 수 있습니다.
 

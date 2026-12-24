@@ -18,7 +18,7 @@ namespace DNCNow
         void BuildTools(FlowLayoutPanel f)
         {
             var t = T.Cur;
-            Header(f, "도구", "DNCNow 는 이름난 오픈소스 도구로 받고 바꿉니다. 공식 GitHub 배포처에서만 받고, SHA-256 값이 맞을 때만 설치합니다.");
+            Header(f, "도구", "DropIn 은 이름난 오픈소스 도구로 받고 바꿉니다. 공식 GitHub 배포처에서만 받고, SHA-256 값이 맞을 때만 설치합니다.");
             foreach (var x in Tools.All)
             {
                 var c = new TCard(Tools.Name(x), Tools.What(x));
@@ -41,19 +41,19 @@ namespace DNCNow
             chk.Click += (s, e) =>
             {
                 bool any = false;
-                if (!Tools.All.Any(Tools.Managed)) { Dialogs.Info(this, "DNCNow 가 받은 도구가 아직 없습니다."); return; }
+                if (!Tools.All.Any(Tools.Managed)) { Dialogs.Info(this, "DropIn 이 받은 도구가 아직 없습니다."); return; }
                 if (!Dialogs.Progress(this, "새 버전 확인", async (p, ct) => { p(-1, "확인 중…"); any = await Tools.Check(ct); })) return;
                 RefreshPage(); if (any) ToolBanner(); else Dialogs.Info(this, "모두 최신 버전입니다.");
             };
             Full(u, L.Row(chk)); f.Controls.Add(u);
 
             var n = new TCard("오픈소스 고지");
-            Full(n, Sub("도구마다 자기 라이선스가 있습니다. DNCNow 는 도구를 고치지 않고 따로 실행만 합니다."));
+            Full(n, Sub("도구마다 자기 라이선스가 있습니다. DropIn 은 도구를 고치지 않고 따로 실행만 합니다."));
             var nb = new TButton("고지 보기", BtnKind.Normal, "\uE8A5"); nb.Click += (s, e) => ShowNotices();
             Full(n, L.Row(nb)); f.Controls.Add(n);
         }
         public static string Notices() { using (var r = new StreamReader(typeof(MainForm).Assembly.GetManifestResourceStream("notices.txt"), Encoding.UTF8)) return r.ReadToEnd(); }
-        void ShowNotices() => Dialogs.Custom(this, "오픈소스 고지", "DNCNow 가 함께 쓰는 도구와 라이선스입니다.", new[] { "닫기" }, b =>
+        void ShowNotices() => Dialogs.Custom(this, "오픈소스 고지", "DropIn 이 함께 쓰는 도구와 라이선스입니다.", new[] { "닫기" }, b =>
         {
             var x = new TextBox { Multiline = true, ReadOnly = true, ScrollBars = ScrollBars.Vertical, BorderStyle = BorderStyle.FixedSingle, BackColor = T.Cur.Input, ForeColor = T.Cur.InputText, Font = T.Cur.Font, Width = T.Dpi(640), Height = T.Dpi(420), Text = Notices().Replace("\r", "").Replace("\n", "\r\n") };
             b.Body.Controls.Add(x); b.Shown += (s, e) => x.Select(0, 0);
@@ -63,7 +63,7 @@ namespace DNCNow
         void BuildLabs(FlowLayoutPanel f)
         {
             var t = T.Cur;
-            Header(f, "실험실", "아직 다듬는 중인 기능입니다. 모두 기본으로 꺼져 있고, 꺼 두면 DNCNow 동작에 아무 영향이 없습니다.");
+            Header(f, "실험실", "아직 다듬는 중인 기능입니다. 모두 기본으로 꺼져 있고, 꺼 두면 DropIn 동작에 아무 영향이 없습니다.");
             foreach (var (key, name, desc, risk) in Labs.All)
             {
                 var c = new TCard(null);

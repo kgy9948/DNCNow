@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.2.0 (2026-12-25) — 새 이름 DropIn · New name: DropIn
+- **DNCNow 의 이름이 DropIn 으로 바뀌었습니다.** 설정과 기록은 그대로 이어집니다. 옛 명령 `dncnow` 도 계속 쓸 수 있습니다
+- 아이콘 · 시작 애니메이션 · 강조 색을 새로 만들었습니다
+- **업데이트한 뒤 다시 켜기** (설정 › 업데이트): 업데이트가 끝나면 쓰던 상태로 다시 켤지 고릅니다
+- 받아 둔 도구(yt-dlp · FFmpeg · Deno)는 다시 받지 않고 그대로 씁니다. 다운로드 폴더에 DNCNow 폴더가 있으면 계속 그곳에 받습니다
+- 업데이트로 받은 파일이 릴리스에 적힌 SHA-256 과 다르면 지우고 설치하지 않습니다
+
+---
+- **DNCNow is now DropIn.** Your settings and history carry over, and the old `dncnow` command keeps working
+- New icon, start animation and accent colour
+- **Reopen after an update** (Settings › Updates): choose whether the app comes back the way it was
+- The tools you already have (yt-dlp, FFmpeg, Deno) are kept, not downloaded again. If your Downloads folder has a DNCNow folder, files keep going there
+- A downloaded update that does not match the SHA-256 of the release is deleted, not installed
+
 ## 1.1.0 (2026-12-22) — 부팅 애니메이션 · Startup animation
 - **앱을 켤 때 짧은 부팅 애니메이션**: 화살표가 받침으로 떨어졌다가 다른 형식으로 나갑니다. 이어서 로고 자리에서 원이 열리며 바로 앱 화면이 나옵니다 (약 1.5초)
 - **끄기**: 설정 › 화면 의 부팅 애니메이션 항목. 클릭하거나 키를 누르면 그때만 건너뜁니다. Windows 의 애니메이션 효과를 꺼 두었으면 나오지 않습니다

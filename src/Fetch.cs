@@ -264,7 +264,7 @@ namespace DNCNow
         // ── 오류 풀이 ──
         static readonly (string re, string msg)[] Known =
         {
-            (@"DRM", "저작권 보호(DRM)가 걸린 콘텐츠라 받을 수 없습니다. DNCNow 는 보호를 풀지 않습니다."),
+            (@"DRM", "저작권 보호(DRM)가 걸린 콘텐츠라 받을 수 없습니다. DropIn 은 보호를 풀지 않습니다."),
             (@"Unsupported URL", "지원하지 않는 사이트이거나, 이 페이지에서 영상을 찾지 못했습니다."),
             (@"is not a valid URL", "올바른 링크가 아닙니다. https:// 로 시작하는 주소를 붙여 넣으세요."),
             (@"confirm you.re not a bot", "사이트가 지금 이 인터넷 연결을 의심해 로그인을 요구합니다. 잠시 뒤 다시 시도하거나 'yt-dlp' 를 업데이트하세요."),

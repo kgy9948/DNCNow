@@ -75,7 +75,9 @@ namespace DNCNow
             if (Labs.On("skipdone")) o.Set("skipdone", true);
             return o;
         }
-        public static string DlDir { get { var d = Kit.Get("dl.dir"); return string.IsNullOrEmpty(d) ? Path.Combine(Files.Downloads, "DNCNow") : d; } set => Kit.Set("dl.dir", value); }
+        /// <summary>옛 이름으로 받던 폴더가 있으면 계속 그곳에 (받은 것이 둘로 나뉘지 않게)</summary>
+        static string Home { get { string old = Path.Combine(Files.Downloads, "DNCNow"); return Directory.Exists(old) ? old : Path.Combine(Files.Downloads, "DropIn"); } }
+        public static string DlDir { get { var d = Kit.Get("dl.dir"); return string.IsNullOrEmpty(d) ? Home : d; } set => Kit.Set("dl.dir", value); }
         /// <summary>비어 있으면 원본 옆</summary>
         public static string CvDir { get => Kit.Get("cv.dir"); set => Kit.Set("cv.dir", value); }
         public static Opt Convert()
@@ -95,7 +97,7 @@ namespace DNCNow
     {
         public static readonly (string key, string name, string desc, string risk)[] All =
         {
-            ("clip", "복사한 링크 알아채기", "DNCNow 가 켜져 있을 때 링크를 복사하면 받기 화면에 띄워 줍니다. 저절로 받지는 않습니다.", "켜 둔 동안 클립보드의 글자에서 링크만 확인합니다. 저장하거나 보내지 않습니다."),
+            ("clip", "복사한 링크 알아채기", "DropIn 이 켜져 있을 때 링크를 복사하면 받기 화면에 띄워 줍니다. 저절로 받지는 않습니다.", "켜 둔 동안 클립보드의 글자에서 링크만 확인합니다. 저장하거나 보내지 않습니다."),
             ("section", "일부 구간만 받기", "받기 › 자세히 에서 시작 · 끝 시간을 정해 그 부분만 받습니다.", "자르는 곳을 다시 인코딩해서 느릴 수 있고, 사이트에 따라 안 될 수 있습니다. 자막은 시간이 맞지 않을 수 있습니다."),
             ("sponsor", "광고 구간 빼고 받기 (SponsorBlock)", "유튜브 영상 속 협찬 · 자기 홍보 · 구독 부탁 구간을 이용자들이 모은 목록을 보고 잘라 냅니다.", "영상 ID 의 해시 일부를 외부 서비스(sponsor.ajay.app)에 보냅니다. 목록이 틀리면 필요한 부분이 잘릴 수 있습니다."),
             ("cookies", "로그인 쿠키 파일 쓰기", "내 계정으로만 볼 수 있는 영상을 받을 때, 브라우저에서 내보낸 cookies.txt 를 씁니다.", "쿠키 파일은 로그인과 같은 힘이 있습니다. 남에게 주지 마세요. 사이트가 계정을 제한할 수 있습니다."),

@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <!--
-    DNCNow : 다운로드 + 변환 (Download aNd Convert). 내려받기는 yt-dlp, 변환은 FFmpeg (앱이 공식 배포처에서 받음)
+    DropIn : 다운로드 + 변환 (Download aNd Convert). 내려받기는 yt-dlp, 변환은 FFmpeg (앱이 공식 배포처에서 받음)
     .NET Framework 4.8 (Windows 10/11 기본 내장) → 런타임 설치 없이 실행.  빌드: dotnet build -c Release
   -->
   <PropertyGroup>
@@ -8,15 +8,15 @@
     <TargetFramework>net48</TargetFramework>
     <LangVersion>latest</LangVersion>
     <Nullable>disable</Nullable>
-    <AssemblyName>DNCNow</AssemblyName>
+    <AssemblyName>DropIn</AssemblyName>
     <RootNamespace>DNCNow</RootNamespace>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <ApplicationIcon>app.ico</ApplicationIcon>
     <PlatformTarget>x64</PlatformTarget>
-    <Version>1.1.0</Version>
-    <Product>DNCNow</Product>
+    <Version>1.2.0</Version>
+    <Product>DropIn</Product>
     <Company>NAMU.LABS</Company>
-    <AssemblyTitle>DNCNow</AssemblyTitle>
+    <AssemblyTitle>DropIn</AssemblyTitle>
     <Description>Download and convert media</Description>
     <DebugType>none</DebugType>
     <SatelliteResourceLanguages>ko</SatelliteResourceLanguages>

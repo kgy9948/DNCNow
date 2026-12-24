@@ -132,7 +132,7 @@ namespace DNCNow
             TInput path = null;
             var miss = Tools.Missing;
             string dir = Opt.DlDir;
-            int r = Dialogs.Custom(this, "DNCNow 시작하기", "링크를 붙여 넣으면 영상 · 음원을 받고, 가진 파일은 다른 형식으로 바꿔 줍니다.", miss.Count > 0 ? new[] { "도구 받고 시작", "나중에" } : new[] { "시작" }, b =>
+            int r = Dialogs.Custom(this, "DropIn 시작하기", "링크를 붙여 넣으면 영상 · 음원을 받고, 가진 파일은 다른 형식으로 바꿔 줍니다.", miss.Count > 0 ? new[] { "도구 받고 시작", "나중에" } : new[] { "시작" }, b =>
             {
                 var t = T.Cur;
                 b.Body.Controls.Add(Rights());

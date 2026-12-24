@@ -1,11 +1,11 @@
-DNCNow - third-party notices · 오픈소스 고지
+DropIn - third-party notices · 오픈소스 고지
 ============================================================
 
-DNCNow 는 아래 도구를 설치 파일에 넣어 배포하지 않습니다. 사용자가 앱에서 받기를 누르면
+DropIn 은 아래 도구를 설치 파일에 넣어 배포하지 않습니다. 사용자가 앱에서 받기를 누르면
 각 도구의 공식 GitHub 릴리스에서 이 PC 로 바로 내려받고, 같은 릴리스가 알려 주는
 SHA-256 값과 맞을 때만 설치합니다. 도구는 고치지 않고 별도 프로그램으로 실행합니다.
 
-DNCNow does not bundle the tools below. When you choose to get them, they are downloaded
+DropIn does not bundle the tools below. When you choose to get them, they are downloaded
 to this PC directly from each project's official GitHub releases and installed only if the
 SHA-256 published with that release matches. They are unmodified and run as separate programs.
 
