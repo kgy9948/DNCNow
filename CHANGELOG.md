@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.1 (2026-12-25) — 창 크기와 업데이트 고침 · Window size and update fixes
+- 받는 동안 창을 최소화하거나 최대화했다가 되돌리면 그때마다 창이 길어지던 문제를 고쳤습니다
+- 앱 안에서 업데이트하면 지금 쓰는 DropIn 이 그 자리에서 바뀝니다. 모든 사용자용으로 폴더를 직접 골라 설치했을 때 사용자 폴더에 하나 더 깔리고 쓰던 것은 옛 버전으로 남던 문제를 고쳤습니다
+
+---
+- The window no longer gets taller each time you minimise or maximise it and bring it back
+- Updating from inside the app now replaces the DropIn you use. If it was installed for all users in a folder of your choice, a second copy went into your user folder and the one in use stayed old
+
 ## 1.2.0 (2026-12-25) — 새 이름 DropIn · New name: DropIn
 - **DNCNow 의 이름이 DropIn 으로 바뀌었습니다.** 설정과 기록은 그대로 이어집니다. 옛 명령 `dncnow` 도 계속 쓸 수 있습니다
 - 아이콘 · 시작 애니메이션 · 강조 색을 새로 만들었습니다
